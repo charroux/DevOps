@@ -1,0 +1,33 @@
+# Gradle
+.gradle/
+build/
+gradle-app.setting
+gradle.bat
+gradlew
+
+# IDE
+.idea/
+.vscode/
+*.iml
+*.iws
+*.ipr
+*.eclipse
+.settings/
+.classpath
+.project
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Maven
+.mvn/
+target/
+
+# Application
+*.jar
+*.war
+
+# Logs
+logs/
+*.log
