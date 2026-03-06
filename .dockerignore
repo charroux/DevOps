@@ -1,0 +1,63 @@
+**/.*
+**/README*
+**/CHANGELOG*
+**/HISTORY*
+!.gitignore
+!.dockerignore
+
+# Build
+build/
+.gradle/
+gradle-app.setting
+*.gradletasknamecache
+gradlew
+gradlew.bat
+
+# IDE
+.idea/
+.vscode/
+*.iml
+*.iws
+*.ipr
+*.eclipse
+.settings/
+.classpath
+.project
+.factorypath
+*.sw?
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+ehthumbs.db
+.AppleDouble
+.LSOverride
+
+# Tests
+src/test/
+**/*Test.java
+**/*Tests.java
+
+# Documentation
+*.md
+docs/
+docs/**
+
+# CI/CD
+.github/
+.gitlab-ci.yml
+.travis.yml
+Jenkinsfile
+
+# Other
+node_modules/
+.npm/
+.yarn/
+dist/
+.cache/
+tmp/
+temp/
+logs/
+*.log
+coverage/

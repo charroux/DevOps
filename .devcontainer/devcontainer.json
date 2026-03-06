@@ -1,0 +1,33 @@
+{
+    "name": "Car Rentals Microservice",
+    "image": "mcr.microsoft.com/devcontainers/java:1-21-bullseye",
+    "features": {
+        "ghcr.io/devcontainers/features/docker-in-docker:2": {},
+        "ghcr.io/devcontainers/features/git:1": {}
+    },
+    "customizations": {
+        "vscode": {
+            "extensions": [
+                "vscjava.extension-pack-for-java",
+                "ms-azuretools.vscode-docker",
+                "eamodio.gitlens"
+            ],
+            "settings": {
+                "java.server.launchMode": "Standard",
+                "files.watcherExclude": {
+                    "**/target": true,
+                    "**/.gradle": true
+                }
+            }
+        }
+    },
+    "forwardPorts": [8080],
+    "portsAttributes": {
+        "8080": {
+            "label": "Application",
+            "onAutoForward": "notify"
+        }
+    },
+    "postCreateCommand": "chmod +x gradlew && ./gradlew clean build && make help",
+    "remoteUser": "vscode"
+}
